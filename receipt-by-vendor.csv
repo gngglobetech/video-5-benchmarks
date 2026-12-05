@@ -1,0 +1,27 @@
+# video-5 receipt-by-vendor - bands: glm-5.3-flash base band,input=42980242 cached=1340015506 output=4377475 requests=6237
+card,in_rate,cached_rate,out_rate,input_usd,cached_usd,output_usd,total_usd
+Z.ai GLM-5.3-Flash (Maya's card),0.15,0.03,0.5,6.45,40.20,2.19,48.84
+OpenAI gpt-6-luna (budget),0.1,0.01,0.5,4.30,13.40,2.19,19.89
+OpenAI gpt-6.2-sol (mid),2.0,0.1,10.0,85.96,134.00,43.77,263.74
+"OpenAI gpt-6.2-astra (flagship, short-ctx)",8.0,0.4,40.0,343.84,536.01,175.10,1054.95
+"OpenAI gpt-6.2-astra (flagship, long-ctx)",16.0,0.8,60.0,687.68,1072.01,262.65,2022.34
+Claude Sonnet 4.6,3.0,0.3,15.0,128.94,402.00,65.66,596.61
+Claude Opus 4.7,5.0,0.5,25.0,214.90,670.01,109.44,994.35
+grok-4.7 (base rates),2.0,0.5,6.0,85.96,670.01,26.26,782.23
+"Meta Muse Wonder (closed, Oct 2026)",4.0,0.2,20.0,171.92,268.00,87.55,527.47
+"Meta Muse Ember (>200K tier, see notes)",0.3,0.012,1.5,12.89,16.08,6.57,35.54
+Llama 4 Maverick hosted 1M (no cache discount),0.2,0.2,0.8,8.60,268.00,3.50,280.10
+
+"# break-even: rig $3100 + power $877/yr, window 35.6 days"
+card,displaced_per_yr,net_after_power,payback_months
+Z.ai GLM-5.3-Flash (Maya's card),501,-376,never (power exceeds displaced spend)
+OpenAI gpt-6-luna (budget),204,-673,never (power exceeds displaced spend)
+OpenAI gpt-6.2-sol (mid),2704,1827,20.4
+"OpenAI gpt-6.2-astra (flagship, short-ctx)",10816,9939,3.7
+"OpenAI gpt-6.2-astra (flagship, long-ctx)",20735,19858,1.9
+Claude Sonnet 4.6,6117,5240,7.1
+Claude Opus 4.7,10195,9318,4.0
+grok-4.7 (base rates),8020,7143,5.2
+"Meta Muse Wonder (closed, Oct 2026)",5408,4531,8.2
+"Meta Muse Ember (>200K tier, see notes)",364,-513,never (power exceeds displaced spend)
+Llama 4 Maverick hosted 1M (no cache discount),2872,1995,18.6

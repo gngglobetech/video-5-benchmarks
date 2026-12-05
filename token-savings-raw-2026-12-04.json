@@ -1,0 +1,254 @@
+{
+ "since": 1793204307.3815117,
+ "models": {
+  "maya-minimax-maya-s.json": {
+   "since": 1793204307.381545,
+   "bands": {
+    "base": {
+     "input": 734,
+     "cached": 430,
+     "output": 1022,
+     "requests": 6
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "minimax-m3.1-flash",
+   "quant": "Maya-S"
+  },
+  "maya-maya-l.json": {
+   "since": 1793216212.6281006,
+   "bands": {
+    "base": {
+     "input": 43029258,
+     "cached": 1341038795,
+     "output": 4399175,
+     "requests": 6251
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "glm-5.3-flash",
+   "quant": "Maya-L"
+  },
+  "maya-ds4.json": {
+   "since": 1793218620.3513243,
+   "bands": {
+    "base": {
+     "input": 1149095,
+     "cached": 182276206,
+     "output": 1230729,
+     "requests": 713
+    },
+    "peak": {
+     "input": 431284,
+     "cached": 72655987,
+     "output": 614979,
+     "requests": 458
+    }
+   },
+   "model": "deepseek-v4.1-flash",
+   "quant": "Maya-S"
+  },
+  "maya-mm3.json": {
+   "since": 1793303259.670337,
+   "bands": {
+    "base": {
+     "input": 21386,
+     "cached": 697,
+     "output": 92809,
+     "requests": 12
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "minimax-m3.1-flash",
+   "quant": "EXL3 3.5 bpw"
+  },
+  "maya-qwen-ud-iq2_xs.json": {
+   "since": 1794539377.1751416,
+   "bands": {
+    "base": {
+     "input": 30503,
+     "cached": 19343,
+     "output": 5693,
+     "requests": 21
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "qwen3.8-flash-next",
+   "quant": "unsloth UD-IQ2_XS"
+  },
+  "maya-cyber-frost.json": {
+   "since": 1794539767.8456943,
+   "bands": {
+    "base": {
+     "input": 23545,
+     "cached": 19714,
+     "output": 4938,
+     "requests": 6
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "cyber-frost-3.8-ps",
+   "quant": "Q5_K_M"
+  },
+  "maya-glm-5.3-ud-iq2_m.json": {
+   "since": 1794701575.7888691,
+   "bands": {
+    "base": {
+     "input": 35518,
+     "cached": 35268,
+     "output": 1186,
+     "requests": 6
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "glm-5.3",
+   "quant": "UD-IQ2_M"
+  },
+  "maya-glm-5.3-maya-xs.json": {
+   "since": 1794715141.6629708,
+   "bands": {
+    "base": {
+     "input": 2279,
+     "cached": 325,
+     "output": 108006,
+     "requests": 42
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "glm-5.3",
+   "quant": "Maya-XS"
+  },
+  "maya-hy4-flash-maya-l.json": {
+   "since": 1795380776.4178486,
+   "bands": {
+    "base": {
+     "input": 90740,
+     "cached": 465931,
+     "output": 7893,
+     "requests": 37
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "hy4-flash",
+   "quant": "Maya-L"
+  },
+  "maya-v04-qwen-32gb.json": {
+   "since": 1796246474.953965,
+   "bands": {
+    "base": {
+     "input": 83126,
+     "cached": 256,
+     "output": 3410,
+     "requests": 20
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "qwen3.8-flash-32gb",
+   "quant": "unsloth UD-IQ2_XS"
+  },
+  "maya-v04-qwen-16gb.json": {
+   "since": 1796247013.304282,
+   "bands": {
+    "base": {
+     "input": 83126,
+     "cached": 256,
+     "output": 3462,
+     "requests": 20
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "qwen3.8-flash-16gb",
+   "quant": "unsloth UD-IQ2_XS"
+  }
+ },
+ "prices": {},
+ "usage": {
+  "since": 1796341309.2145827,
+  "days": {
+   "2026-12-03": {
+    "api\tglm-5.3-flash\tPython-urllib": [
+     72522,
+     56,
+     14407,
+     15
+    ],
+    "api\tqwen3.8-flash-32gb\tPython-urllib": [
+     41691,
+     128,
+     1718,
+     10
+    ],
+    "api\tqwen3.8-flash-16gb\tPython-urllib": [
+     41691,
+     128,
+     1718,
+     10
+    ],
+    "api\tglm-5.3-flash\topencode": [
+     76130837,
+     75249245,
+     122364,
+     233
+    ]
+   },
+   "2026-12-04": {
+    "api\tglm-5.3-flash\topencode": [
+     55131344,
+     54484364,
+     69184,
+     140
+    ]
+   }
+  }
+ }
+}
